@@ -60,8 +60,11 @@ function App() {
     <>
       <header className="header">
         <a className="brand" href="#" aria-label="Lovric početna">
-          <span className="brand-mark">L</span>
-          <span>LOVRIC</span>
+          <img
+            className="brand-logo"
+            src={`${import.meta.env.BASE_URL}lovric-logo.png`}
+            alt="Lovric Gradnje"
+          />
         </a>
         <button
           className="menu-button"
@@ -199,8 +202,11 @@ function App() {
 
       <footer className="footer">
         <a className="brand" href="#" aria-label="Lovric početna">
-          <span className="brand-mark">L</span>
-          <span>LOVRIC</span>
+          <img
+            className="brand-logo"
+            src={`${import.meta.env.BASE_URL}lovric-logo.png`}
+            alt="Lovric Gradnje"
+          />
         </a>
         <div className="footer-meta">
           <p>Gradimo pouzdano i odgovorno.</p>
