@@ -65,6 +65,29 @@ a { color: inherit; text-decoration: none; }
   font-weight: 800;
 }
 
+.language-toggle {
+  height: 40px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #8991a3;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.language-toggle button {
+  border: 0;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  padding: 8px 2px;
+  font: inherit;
+}
+
+.language-toggle button.active {
+  color: var(--lime);
+}
+
 .menu-button { display: none; }
 
 .hero {
@@ -413,6 +436,7 @@ a { color: inherit; text-decoration: none; }
   .nav.open { display: flex; flex-direction: column; align-items: stretch; gap: 0; }
   .nav a { padding: 14px 0; border-bottom: 1px solid rgba(255,255,255,.08); }
   .nav-contact { margin-top: 12px; text-align: center; }
+  .language-toggle { height: 48px; justify-content: flex-start; }
   .hero { min-height: 650px; align-items: end; }
   .hero-image {
     inset: 0;
