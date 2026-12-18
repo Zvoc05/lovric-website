@@ -126,8 +126,11 @@ function App() {
   useEffect(() => {
     document.documentElement.lang = language
     document.title = language === 'hr'
-      ? 'Lovric — Gradimo na čvrstim temeljima'
-      : 'Lovric — Building on solid foundations'
+      ? 'LOVRIĆ GRAĐENJE d.o.o. | Garešnički Brestovac'
+      : 'LOVRIĆ GRAĐENJE d.o.o. | Construction in Garešnički Brestovac'
+    document.querySelector('meta[name="description"]').setAttribute('content', language === 'hr'
+      ? 'LOVRIĆ GRAĐENJE d.o.o. je građevinska tvrtka iz Garešničkog Brestovca. Građenje stambenih i nestambenih zgrada.'
+      : 'LOVRIĆ GRAĐENJE d.o.o. is a construction company in Garešnički Brestovac, Croatia, building residential and non-residential properties.')
     localStorage.setItem('lovric-language', language)
   }, [language])
 
