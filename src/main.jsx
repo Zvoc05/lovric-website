@@ -18,31 +18,31 @@ const copy = {
     titleTwo: 'čvrstim temeljima.',
     heroCopy: 'Pouzdano gradimo objekte koji oplemenjuju zajednicu i traju generacijama.',
     viewProjects: 'Pogledaj projekte',
-    stats: ['Osnovali smo tvrtku', 'Završenih projekata', 'Godina iskustva', 'Kvadratnih metara'],
+    companyEyebrow: 'O nama',
+    companyName: 'LOVRIĆ GRAĐENJE d.o.o.',
+    companyCopy: 'Građevinska tvrtka sa sjedištem u Garešničkom Brestovcu, osnovana 2017. godine.',
+    companyLabels: ['Sjedište', 'Djelatnost', 'OIB'],
+    companyAddress: '30. svibnja 39A, 43280 Garešnički Brestovac',
+    companyActivity: 'Građenje stambenih i nestambenih zgrada',
     whatWeDo: 'Što radimo',
     whatWeDoTitle: 'Što radimo?',
-    whatWeDoCopy: 'Od prve ideje do predaje ključeva — vodimo projekt jasno, odgovorno i učinkovito.',
+    whatWeDoCopy: 'Gradnja počinje dobrom pripremom i jasnim dogovorom o potrebama projekta.',
     services: [
-      ['Gradnja zgrada', 'Kompletna realizacija stambenih i poslovnih objekata od temelja do završnih radova.'],
-      ['Obnova i rekonstrukcije', 'Modernizacija, nadogradnja i prenamjena postojećih građevina uz očuvanje njihove vrijednosti.'],
-      ['Inženjerske usluge', 'Stručni nadzor, tehničko planiranje i koordinacija svih faza građevinskog projekta.'],
+      ['Gradnja zgrada', 'Građevinski radovi na stambenim i nestambenim objektima.'],
+      ['Obnova i rekonstrukcije', 'Radovi na obnovi i prilagodbi postojećih građevina.'],
+      ['Priprema projekta', 'Razgovor o potrebama, opsegu radova i mogućnostima izvedbe.'],
     ],
     learnMore: 'Saznaj više',
     selectedProjects: 'Odabrani projekti',
-    allProjects: 'Svi projekti',
-    projects: [
-      ['Vila Kvarner', 'Opatija'],
-      ['Poslovna zona', 'Zagreb'],
-    ],
-    viewProject: 'Pogledaj projekt',
+    projectPlaceholder: 'Informacije i fotografije projekata bit će objavljene naknadno.',
     expertise: 'Naše stručnosti',
     areasTitle: 'Područja rada',
-    areasCopy: 'Pratimo standarde moderne gradnje i prilagođavamo rješenja prostoru i investitoru.',
+    areasCopy: 'Svaki projekt ima različite zahtjeve. Opseg radova dogovara se prema potrebama projekta.',
     areas: [
       ['Stambena gradnja', 'Obiteljske kuće i višestambeni objekti.'],
       ['Poslovni objekti', 'Moderni objekti za poslovanje i razvoj.'],
-      ['Projektiranje', 'Integralno planiranje i tehnička dokumentacija.'],
-      ['Nadzor gradnje', 'Kontrola kvalitete kroz sve faze izgradnje.'],
+      ['Obnova', 'Prilagodba i obnova postojećih prostora.'],
+      ['Građevinski radovi', 'Radovi prema dogovorenim potrebama projekta.'],
     ],
     startProject: 'Započnimo projekt',
     contactTitleOne: 'Imate ideju?',
@@ -55,10 +55,8 @@ const copy = {
     optional: 'nije obvezno',
     message: 'Poruka',
     messagePlaceholder: 'Opišite kratko vaš projekt',
-    sent: 'Hvala! Vaš mail klijent će se sada otvoriti.',
+    contactUnavailable: 'Kontakt obrazac trenutačno nije dostupan. Kontakt podaci bit će objavljeni naknadno.',
     submit: 'Pošalji upit',
-    mailSubject: 'Upit sa web stranice',
-    notProvided: 'Nije navedeno',
     footer: 'Gradimo pouzdano i odgovorno.',
   },
   en: {
@@ -70,31 +68,31 @@ const copy = {
     titleTwo: 'solid foundations.',
     heroCopy: 'We build reliable spaces that enrich communities and last for generations.',
     viewProjects: 'View projects',
-    stats: ['Founded in', 'Completed projects', 'Years of experience', 'Square meters'],
+    companyEyebrow: 'About us',
+    companyName: 'LOVRIĆ GRAĐENJE d.o.o.',
+    companyCopy: 'A construction company based in Garešnički Brestovac, founded in 2017.',
+    companyLabels: ['Registered address', 'Main activity', 'Company ID (OIB)'],
+    companyAddress: '30. svibnja 39A, 43280 Garešnički Brestovac, Croatia',
+    companyActivity: 'Construction of residential and non-residential buildings',
     whatWeDo: 'What we do',
     whatWeDoTitle: 'What we do',
-    whatWeDoCopy: 'From the first idea to handover, we manage every project clearly, responsibly and efficiently.',
+    whatWeDoCopy: 'Construction starts with careful preparation and a clear understanding of the project.',
     services: [
-      ['Building construction', 'Complete delivery of residential and commercial buildings, from foundations to finishing works.'],
-      ['Renovation and reconstruction', 'Modernisation, extension and conversion of existing buildings while preserving their value.'],
-      ['Engineering services', 'Professional supervision, technical planning and coordination of every project phase.'],
+      ['Building construction', 'Construction work on residential and non-residential buildings.'],
+      ['Renovation and reconstruction', 'Renovation and adaptation of existing buildings.'],
+      ['Project preparation', 'Discussing the project requirements, scope and construction options.'],
     ],
     learnMore: 'Learn more',
     selectedProjects: 'Selected projects',
-    allProjects: 'All projects',
-    projects: [
-      ['Villa Kvarner', 'Opatija'],
-      ['Business District', 'Zagreb'],
-    ],
-    viewProject: 'View project',
+    projectPlaceholder: 'Project information and photos will be added later.',
     expertise: 'Our expertise',
     areasTitle: 'Areas of work',
-    areasCopy: 'We follow modern construction standards and adapt solutions to the space and investor.',
+    areasCopy: 'Every project has different requirements. The scope of work is agreed to suit each project.',
     areas: [
       ['Residential construction', 'Family houses and multi-residential buildings.'],
       ['Commercial buildings', 'Modern buildings for business and development.'],
-      ['Planning', 'Integrated planning and technical documentation.'],
-      ['Construction supervision', 'Quality control throughout every stage of construction.'],
+      ['Renovation', 'Adapting and renovating existing spaces.'],
+      ['Construction work', 'Work tailored to the agreed project requirements.'],
     ],
     startProject: 'Start a project',
     contactTitleOne: 'Have an idea?',
@@ -107,10 +105,8 @@ const copy = {
     optional: 'optional',
     message: 'Message',
     messagePlaceholder: 'Briefly describe your project',
-    sent: 'Thank you! Your email client will now open.',
+    contactUnavailable: 'The contact form is currently unavailable. Contact details will be added later.',
     submit: 'Send inquiry',
-    mailSubject: 'Website inquiry',
-    notProvided: 'Not provided',
     footer: 'Building with confidence and responsibility.',
   },
 }
@@ -122,14 +118,8 @@ function getInitialLanguage() {
   return browserLanguage.toLowerCase().startsWith('hr') ? 'hr' : 'en'
 }
 
-const projectImages = [
-  'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=85',
-  'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=85',
-]
-
 function App() {
   const [menuOpen, setMenuOpen] = useState(false)
-  const [submitted, setSubmitted] = useState(false)
   const [language, setLanguage] = useState(getInitialLanguage)
   const t = copy[language]
 
@@ -143,22 +133,6 @@ function App() {
 
   function changeLanguage(nextLanguage) {
     setLanguage(nextLanguage)
-  }
-
-  function handleSubmit(event) {
-    event.preventDefault()
-    const data = new FormData(event.currentTarget)
-    const name = data.get('name')
-    const email = data.get('email')
-    const phone = data.get('phone')
-    const message = data.get('message')
-    const subject = encodeURIComponent(`${t.mailSubject} — ${name}`)
-    const body = encodeURIComponent(
-      `${t.name}: ${name}\n${t.email}: ${email}\n${t.phone}: ${phone || t.notProvided}\n\n${t.message}:\n${message}`
-    )
-    setSubmitted(true)
-    event.currentTarget.reset()
-    window.location.href = `mailto:info@lovric.hr?subject=${subject}&body=${body}`
   }
 
   return (
@@ -213,11 +187,17 @@ function App() {
           </div>
         </section>
 
-        <section className="stats" aria-label={language === 'hr' ? 'Lovric u brojevima' : 'Lovric in numbers'}>
-          <div><strong>2021.</strong><span>{t.stats[0]}</span></div>
-          <div><strong>18+</strong><span>{t.stats[1]}</span></div>
-          <div><strong>5+</strong><span>{t.stats[2]}</span></div>
-          <div><strong>550</strong><span>{t.stats[3]}</span></div>
+        <section className="company-info" aria-labelledby="company-heading">
+          <div>
+            <p className="eyebrow dark">{t.companyEyebrow}</p>
+            <h2 id="company-heading">{t.companyName}</h2>
+            <p className="company-copy">{t.companyCopy}</p>
+          </div>
+          <dl className="company-details">
+            <div><dt>{t.companyLabels[0]}</dt><dd>{t.companyAddress}</dd></div>
+            <div><dt>{t.companyLabels[1]}</dt><dd>{t.companyActivity}</dd></div>
+            <div><dt>{t.companyLabels[2]}</dt><dd>66371201250</dd></div>
+          </dl>
         </section>
 
         <section className="section services" id="usluge">
@@ -248,20 +228,8 @@ function App() {
               <p className="eyebrow">{t.selectedProjects}</p>
               <h2>{t.selectedProjects}</h2>
             </div>
-            <a className="button button-lime" href="#reference">{t.allProjects} <Arrow /></a>
           </div>
-          <div className="project-grid">
-            {t.projects.map((project, index) => (
-              <article className="project-card" key={project[0]}>
-                <img src={projectImages[index]} alt={project[0]} />
-                <div>
-                  <p>{project[1]}</p>
-                  <h3>{project[0]}</h3>
-                  <a href="#kontakt" aria-label={`${t.viewProject}: ${project[0]}`}><Arrow /></a>
-                </div>
-              </article>
-            ))}
-          </div>
+          <p className="project-placeholder">{t.projectPlaceholder}</p>
         </section>
 
         <section className="section areas" id="reference">
@@ -288,27 +256,27 @@ function App() {
             <p className="eyebrow dark">{t.startProject}</p>
             <h2>{t.contactTitleOne}<br />{t.contactTitleTwo}</h2>
           </div>
-          <form className="contact-form" onSubmit={handleSubmit}>
+          <form className="contact-form" onSubmit={(event) => event.preventDefault()}>
+            <p className="contact-unavailable" role="status">{t.contactUnavailable}</p>
             <div className="form-row">
               <label>
                 {t.name}
-                <input type="text" name="name" placeholder={t.namePlaceholder} required />
+                <input type="text" name="name" placeholder={t.namePlaceholder} disabled />
               </label>
               <label>
                 {t.email}
-                <input type="email" name="email" placeholder={t.emailPlaceholder} required />
+                <input type="email" name="email" placeholder={t.emailPlaceholder} disabled />
               </label>
             </div>
             <label>
               {t.phone} <span>({t.optional})</span>
-              <input type="tel" name="phone" placeholder="+385" />
+              <input type="tel" name="phone" placeholder="+385" disabled />
             </label>
             <label>
               {t.message}
-              <textarea name="message" rows="4" placeholder={t.messagePlaceholder} required />
+              <textarea name="message" rows="4" placeholder={t.messagePlaceholder} disabled />
             </label>
-            {submitted && <p className="form-success" role="status">{t.sent}</p>}
-            <button className="button button-dark form-submit" type="submit">
+            <button className="button button-dark form-submit" type="submit" disabled>
               {t.submit} <Arrow />
             </button>
           </form>

@@ -105,7 +105,7 @@ a { color: inherit; text-decoration: none; }
   inset: 0 0 0 44%;
   background:
     linear-gradient(90deg, var(--navy) 0%, rgba(17,17,17,.3) 26%, rgba(17,17,17,.05) 70%),
-    url('https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1600&q=88') center 56%/cover;
+    url('/Arhitekt.jpg') center 56%/cover;
 }
 
 .hero-content {
@@ -189,6 +189,45 @@ a { color: inherit; text-decoration: none; }
 .stats strong { font-size: 38px; line-height: 1; }
 .stats span { margin-top: 10px; font-size: 12px; font-weight: 700; }
 
+.company-info {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  padding: 72px 5.6%;
+  background: var(--lime);
+}
+
+.company-info h2 {
+  margin: 0;
+  font-size: clamp(26px, 3vw, 42px);
+  letter-spacing: -1px;
+}
+
+.company-copy {
+  max-width: 520px;
+  margin: 16px 0 0;
+  line-height: 1.7;
+}
+
+.company-details {
+  display: grid;
+  gap: 18px;
+  margin: 0;
+}
+
+.company-details dt {
+  margin-bottom: 5px;
+  color: #555;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.company-details dd {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 700;
+}
+
 .section { padding: 96px 5.6%; }
 
 .section-heading {
@@ -253,6 +292,26 @@ a { color: inherit; text-decoration: none; }
   justify-content: space-between;
   align-items: end;
   margin-bottom: 42px;
+}
+
+.project-placeholder {
+  max-width: 640px;
+  margin: 0;
+  color: #d1d1d1;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.contact-unavailable {
+  margin: 0;
+  color: #555;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.form-submit:disabled {
+  cursor: not-allowed;
+  opacity: .65;
 }
 
 .project-grid {
@@ -442,7 +501,7 @@ a { color: inherit; text-decoration: none; }
     inset: 0;
     background:
       linear-gradient(0deg, var(--navy) 0%, rgba(17,17,17,.78) 46%, rgba(17,17,17,.05) 85%),
-      url('https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1200&q=85') center/cover;
+      url('/Arhitekt.jpg') center/cover;
   }
   .hero-content { width: 100%; padding: 420px 5.6% 54px; }
   .hero h1 { font-size: 48px; letter-spacing: -2.5px; }
@@ -452,6 +511,7 @@ a { color: inherit; text-decoration: none; }
   .stats div:nth-child(2) { border-right: 0; }
   .stats div:nth-child(3), .stats div:nth-child(4) { border-bottom: 0; }
   .stats strong { font-size: 30px; }
+  .company-info { grid-template-columns: 1fr; gap: 32px; padding: 56px 5.6%; }
   .section { padding: 70px 5.6%; }
   .section-heading, .featured-heading { align-items: start; flex-direction: column; gap: 24px; }
   .section h2, .featured h2 { font-size: 43px; }
